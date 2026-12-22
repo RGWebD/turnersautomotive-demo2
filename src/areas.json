@@ -1,0 +1,488 @@
+[
+{
+"name": "Lake Geneva",
+"county": "Clay",
+"air": 1.3,
+"road": 1.4,
+"min": 3,
+"dir": "southeast",
+"group": "melrose-florahome"
+},
+{
+"name": "Putnam Hall",
+"county": "Putnam",
+"air": 5.2,
+"road": 5.4,
+"min": 7,
+"dir": "southeast",
+"group": "melrose-florahome"
+},
+{
+"name": "Melrose",
+"county": "Putnam",
+"air": 5.3,
+"road": 7.3,
+"min": 13,
+"dir": "south-southwest",
+"group": "melrose-florahome"
+},
+{
+"name": "Grandin",
+"county": "Putnam",
+"air": 7.5,
+"road": 8.3,
+"min": 11,
+"dir": "east-southeast",
+"group": "melrose-florahome"
+},
+{
+"name": "Florahome",
+"county": "Putnam",
+"air": 9.3,
+"road": 10.5,
+"min": 14,
+"dir": "east-southeast",
+"group": "melrose-florahome"
+},
+{
+"name": "McMeekin",
+"county": "Putnam",
+"air": 13.1,
+"road": 15.4,
+"min": 26,
+"dir": "south",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Interlachen",
+"county": "Putnam",
+"air": 13.7,
+"road": 16.5,
+"min": 26,
+"dir": "southeast",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Orange Heights",
+"county": "Alachua",
+"air": 8.1,
+"road": 13.2,
+"min": 22,
+"dir": "southwest",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Hawthorne",
+"county": "Alachua",
+"air": 13.8,
+"road": 17.4,
+"min": 29,
+"dir": "south-southwest",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Edgar",
+"county": "Putnam",
+"air": 13.8,
+"road": 20.7,
+"min": 34,
+"dir": "south-southeast",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Johnson",
+"county": "Putnam",
+"air": 14.1,
+"road": 19.2,
+"min": 30,
+"dir": "south-southeast",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Keuka",
+"county": "Putnam",
+"air": 14.1,
+"road": 18.9,
+"min": 30,
+"dir": "south-southeast",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Mannville",
+"county": "Putnam",
+"air": 14.3,
+"road": 17.1,
+"min": 27,
+"dir": "southeast",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Hollister",
+"county": "Putnam",
+"air": 16.9,
+"road": 20.8,
+"min": 34,
+"dir": "southeast",
+"group": "interlachen-hawthorne"
+},
+{
+"name": "Carraway",
+"county": "Putnam",
+"air": 15.3,
+"road": 16.6,
+"min": 23,
+"dir": "east-southeast",
+"group": "palatka"
+},
+{
+"name": "Bardin",
+"county": "Putnam",
+"air": 18.7,
+"road": 23.3,
+"min": 32,
+"dir": "east-southeast",
+"group": "palatka"
+},
+{
+"name": "Springside",
+"county": "Putnam",
+"air": 20.1,
+"road": 21.5,
+"min": 29,
+"dir": "east-southeast",
+"group": "palatka"
+},
+{
+"name": "Palatka",
+"county": "Putnam",
+"air": 23.1,
+"road": 25.3,
+"min": 36,
+"dir": "east-southeast",
+"group": "palatka"
+},
+{
+"name": "Bostwick",
+"county": "Putnam",
+"air": 23.4,
+"road": 32.2,
+"min": 44,
+"dir": "east",
+"group": "palatka"
+},
+{
+"name": "Rodman",
+"county": "Putnam",
+"air": 23.5,
+"road": 32.0,
+"min": 45,
+"dir": "southeast",
+"group": "palatka"
+},
+{
+"name": "Lundy",
+"county": "Putnam",
+"air": 25.4,
+"road": 28.5,
+"min": 43,
+"dir": "east-southeast",
+"group": "palatka"
+},
+{
+"name": "East Palatka",
+"county": "Putnam",
+"air": 27.3,
+"road": 29.4,
+"min": 43,
+"dir": "east-southeast",
+"group": "palatka"
+},
+{
+"name": "Satsuma",
+"county": "Putnam",
+"air": 27.3,
+"road": 38.1,
+"min": 57,
+"dir": "southeast",
+"group": "palatka"
+},
+{
+"name": "Saratoga",
+"county": "Putnam",
+"air": 26.9,
+"road": 40.9,
+"min": 65,
+"dir": "southeast",
+"group": "palatka"
+},
+{
+"name": "Clay Landing",
+"county": "Putnam",
+"air": 27.9,
+"road": 37.5,
+"min": 58,
+"dir": "east",
+"group": "palatka"
+},
+{
+"name": "Nashua",
+"county": "Putnam",
+"air": 28.1,
+"road": 41.0,
+"min": 63,
+"dir": "southeast",
+"group": "palatka"
+},
+{
+"name": "Federal Point",
+"county": "Putnam",
+"air": 29.0,
+"road": 38.2,
+"min": 60,
+"dir": "east",
+"group": "palatka"
+},
+{
+"name": "San Mateo",
+"county": "Putnam",
+"air": 29.2,
+"road": 32.1,
+"min": 47,
+"dir": "east-southeast",
+"group": "palatka"
+},
+{
+"name": "Lochloosa",
+"county": "Alachua",
+"air": 19.3,
+"road": 23.1,
+"min": 35,
+"dir": "south-southwest",
+"group": "lochloosa-citra"
+},
+{
+"name": "Orange Springs",
+"county": "Marion",
+"air": 19.8,
+"road": 25.5,
+"min": 41,
+"dir": "south-southeast",
+"group": "lochloosa-citra"
+},
+{
+"name": "Cross Creek",
+"county": "Alachua",
+"air": 22.2,
+"road": 31.4,
+"min": 47,
+"dir": "south-southwest",
+"group": "lochloosa-citra"
+},
+{
+"name": "Island Grove",
+"county": "Alachua",
+"air": 23.3,
+"road": 27.0,
+"min": 39,
+"dir": "south-southwest",
+"group": "lochloosa-citra"
+},
+{
+"name": "Micanopy",
+"county": "Alachua",
+"air": 24.5,
+"road": 32.9,
+"min": 49,
+"dir": "southwest",
+"group": "lochloosa-citra"
+},
+{
+"name": "McIntosh",
+"county": "Marion",
+"air": 25.9,
+"road": 38.5,
+"min": 56,
+"dir": "south-southwest",
+"group": "lochloosa-citra"
+},
+{
+"name": "Citra",
+"county": "Marion",
+"air": 26.2,
+"road": 29.8,
+"min": 43,
+"dir": "south",
+"group": "lochloosa-citra"
+},
+{
+"name": "Theressa",
+"county": "Bradford",
+"air": 4.4,
+"road": 5.4,
+"min": 9,
+"dir": "northwest",
+"group": "starke-bradford-union"
+},
+{
+"name": "Hampton",
+"county": "Bradford",
+"air": 8.7,
+"road": 10.2,
+"min": 16,
+"dir": "northwest",
+"group": "starke-bradford-union"
+},
+{
+"name": "Starke",
+"county": "Bradford",
+"air": 12.4,
+"road": 13.5,
+"min": 20,
+"dir": "north-northwest",
+"group": "starke-bradford-union"
+},
+{
+"name": "Lawtey",
+"county": "Bradford",
+"air": 18.5,
+"road": 21.0,
+"min": 32,
+"dir": "north",
+"group": "starke-bradford-union"
+},
+{
+"name": "Brooker",
+"county": "Bradford",
+"air": 19.7,
+"road": 22.9,
+"min": 39,
+"dir": "west-northwest",
+"group": "starke-bradford-union"
+},
+{
+"name": "Raiford",
+"county": "Union",
+"air": 23.2,
+"road": 26.7,
+"min": 40,
+"dir": "north-northwest",
+"group": "starke-bradford-union"
+},
+{
+"name": "Lake Butler",
+"county": "Union",
+"air": 24.9,
+"road": 28.5,
+"min": 40,
+"dir": "northwest",
+"group": "starke-bradford-union"
+},
+{
+"name": "Worthington Springs",
+"county": "Union",
+"air": 25.1,
+"road": 30.3,
+"min": 54,
+"dir": "west-northwest",
+"group": "starke-bradford-union"
+},
+{
+"name": "Earleton",
+"county": "Alachua",
+"air": 5.4,
+"road": 13.0,
+"min": 23,
+"dir": "west-southwest",
+"group": "waldo"
+},
+{
+"name": "Waldo",
+"county": "Alachua",
+"air": 8.5,
+"road": 16.3,
+"min": 25,
+"dir": "west",
+"group": "waldo"
+},
+{
+"name": "Bell",
+"county": "Gilchrist",
+"air": 50.2,
+"road": 65.2,
+"min": 103,
+"dir": "west",
+"group": "waldo"
+},
+{
+"name": "Camp Blanding / Belmore",
+"county": "Clay",
+"air": 10.4,
+"road": 11.9,
+"min": 22,
+"dir": "northeast",
+"group": "northeast-clay"
+},
+{
+"name": "Penney Farms",
+"county": "Clay",
+"air": 18.8,
+"road": 22.2,
+"min": 30,
+"dir": "northeast",
+"group": "northeast-clay"
+},
+{
+"name": "Middleburg",
+"county": "Clay",
+"air": 19.9,
+"road": 23.9,
+"min": 34,
+"dir": "north-northeast",
+"group": "northeast-clay"
+},
+{
+"name": "Asbury Lake",
+"county": "Clay",
+"air": 23.2,
+"road": 28.6,
+"min": 43,
+"dir": "northeast",
+"group": "northeast-clay"
+},
+{
+"name": "Green Cove Springs",
+"county": "Clay",
+"air": 24.9,
+"road": 30.2,
+"min": 44,
+"dir": "northeast",
+"group": "northeast-clay"
+},
+{
+"name": "Doctors Inlet",
+"county": "Clay",
+"air": 26.5,
+"road": 30.9,
+"min": 46,
+"dir": "northeast",
+"group": "northeast-clay"
+},
+{
+"name": "Fleming Island",
+"county": "Clay",
+"air": 28.8,
+"road": 34.8,
+"min": 53,
+"dir": "northeast",
+"group": "northeast-clay"
+},
+{
+"name": "Lakeside",
+"county": "Clay",
+"air": 28.8,
+"road": 31.7,
+"min": 46,
+"dir": "north-northeast",
+"group": "northeast-clay"
+}
+]

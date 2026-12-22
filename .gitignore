@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+.claude/
+# superseded by ui.js and scene.js
+src/js/main.js
+docs/assets/main.js
